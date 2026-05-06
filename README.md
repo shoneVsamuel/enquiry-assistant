@@ -1,2 +1,7 @@
-# enquiry-assistant
-AI-powered educational enquiry assistant with RAG pipeline, intent classification, lead capture, and WhatsApp-style chat UI. Built with FastAPI, LangChain, FAISS, Groq LLaMA, and SQLite.
+# 🎓 BrightPath Academy — AI Enquiry Assistant
+
+An AI-powered educational enquiry assistant that handles course queries, captures leads, and triggers follow-up reminders — built with a RAG pipeline and WhatsApp-style chat interface.
+
+---
+
+## 🧠 Architecture
